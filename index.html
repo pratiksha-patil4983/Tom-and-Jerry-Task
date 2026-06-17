@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tom & Jerry Project</title>
+</head>
+
+<body>
+
+    <div style="text-align: center;">
+        <h1>Tom & Jerry Project</h1>
+
+        <button onclick="start()">start</button>
+
+        <img id="Tom&jerry" src="Tom&jerry.png" alt=" " width="300">
+
+        <button onclick="stop()">Stop</button>
+    </div>
+
+    <script>
+        function start() {
+            document.getElementById("Tom&jerry").src = "tom and jerry.gif";
+        }
+
+        function stop() {
+            document.getElementById("Tom&jerry").src = "Tom&jerry.png";
+        }
+    </script>
+
+</body>
+
+</html>
